@@ -3,6 +3,7 @@ margin : 0 ;
 padding : 0;
 box-sizing : border-box;
 font-family:Cambria;
+}
 
 body{
     background-color:rgb(184, 134, 11);
@@ -14,7 +15,7 @@ body{
 
 .calculadora{
     background-color:rgba(197, 227, 233, 0.753);
-    width: 350 px;
+    width: 350px;
     max-width: 100%;
     color:black;
     padding: 1.5rem;
@@ -57,4 +58,3 @@ background-color:darkgrey;
     grid-row: span 2;
 }
 
-}
